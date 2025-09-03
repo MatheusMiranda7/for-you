@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Contrato de Namoro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Botão que abre o menu -->
+<div class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</div>
+
+  <!-- Menu lateral com links -->
+  <nav class="sidebar" id="sidebar">
+    <a href="home.html"><i class="fas fa-home"></i> Home</a>
+    <a href="fotos.html"><i class="fas fa-heart"></i> Nós</a>
+    <a href="contrato.html"><i class="fas fa-file-contract"></i> Contrato</a>
+    <a href="https://open.spotify.com/playlist/1OeaweSisAMOKtZWN0Isdo?si=vrKcLni6Rf6HM-VP0L0oNg&pi=0atvvAnET-G0p" target="_blank"><i class="fas fa-music"></i> Nossas Músicas</a>
+    <a href="futuro.html"><i class="fas fa-star"></i> Futuro</a>
+  </nav>
+
+    <!-- Depoimento -->
+  <section class="depoimento">
+    <h3>💌 Do Matheus Miranda para o amor da minha vida</h3>
+    <p>Algumas coisas ficarão para sempre na minha memória, como a sua roupa na primeira vez que eu te vi (blusinha verde e short preto com tenis branco), o "Eu te amo" que saiu da minha boca sem eu poder controlar, nós dois em call por horas, quando te encontrei pela primeira vez e a sua timidez tão grande que nem conseguia olhar para mim, esse momento em que estou te entragando nossa aliança de namoro, nosso momentos maravilhosos e a certeza de que teremos muito mais.</p>
+    <p>
+      Você é a maior surpresa da minha vida, daquelas que a gente não espera, mas muda tudo. O seu sorriso é o código que reinicia meu sistema, e seu carinho é a atualização que eu nem sabia que precisava.
+    </p>
+    <h2>Sim! eu te amo mais do que o Corinthians</h2>
+  </section>
+
+  <!-- Texto antes do contrato -->
+  <div class="texto-romantico">
+    <p>
+      Abaixo está um contrato muito importante, que define os termos do nosso relacionamento... Spoiler: tem muita gracinha, risadas e amor envolvido 💖<br>
+      Mas cuidado: ao clicar em aceitar, você corre o risco de ganhar abraços infinitos, mensagens diárias dizendo “Te amo”, minhas gracinhas, beijos e os cheirinhos que aprendi com voce até nos momentos mais aleatórios 😘
+    </p>
+  </div>
+
+  <!-- Botão para abrir a carta -->
+  <div class="carta-container">
+    <button id="mostrarCarta" class="btn-animado">📜 Abrir Contrato de Namoro</button>
+
+    <!-- Carta oculta inicialmente -->
+    <div id="carta" class="oculto">
+      <h2>Contrato Oficial de Namoro 💖</h2>
+      <p>Eu, Matheus, declaro oficialmente que:</p>
+      <ul>
+        <li>❤️ Vou estar com você todos os dias que você acordar, (mesmo estando de mau-humor).</li>
+        <li>❤️ Estarei com você nos dias bons e nos dias ruins e vou sempre fazer de tudo para que os dias ruins se tornem bons.</li>
+        <li>❤️ Seus dramas serão ouvidos (e a maioria resolvidos com chocolate Raffaello ou Óreo branco).</li>
+        <li>❤️ Carinho, beijos, cheirinhos, cafuné e massagens serão infinitos e intransferíveis (você pode e DEVE retribuir tudo isso também viu, obrigado, de nada).</li>
+        <li>❤️ Estarei em suas TPMs que duram o mês todo.</li>
+        <li>❤️ Todos os dias direi o quanto você é linda, mesmo descabelada, ou puta da vida comigo.</li>
+        <li>❤️ É um prazer orar junto com você todos os dias para Deus continuar abençoando nosso relacionamento.</li>
+      </ul>
+      <p>Se você aceitar esses termos, clique no botão abaixo e prepare-se para viver a história de amor mais maluca e maravilhosa que já existiu! 💕</p>
+
+      <!-- Botão para aceitar o contrato -->
+      <button id="aceitarContrato" class="btn-animado">✅ Aceitar os Termos do Amor</button>
+    </div>
+
+    <!-- Mensagem final (oculta) -->
+    <div id="mensagemFinal" class="oculto mensagem-final">
+      <h3>Contrato aceito! Você fez a melhor escolha da sua vida, somos oficialmente um casal perfeito! 💑</h3>
+    </div>
+  </div>
+
+  <div class="barra-frases">
+    <div class="frases-movendo">
+      Nosso amor é o mais importante para mim ❤️ • Ir no festival aquele dia foi o melhor presente que Deus me deu 🎁 • Quero rir com você todos os dias 😂 • Quero viver os melhores momentos da minha vida com você 🧬 • Te amo mais a cada segundo que passa ⏳ •
+    </div>
+  </div>
+
+  <footer class="footer-romantico">
+    <p>Feito com Amor por Matheus, só para você!</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidebar = document.getElementById('sidebar');
+
+    menuToggle.addEventListener('click', () => {
+      sidebar.classList.toggle('active');
+    });
+  </script>
+
+  <script src="scripts.js"></script>
+
+</body>
+</html>

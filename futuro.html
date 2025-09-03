@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Nosso Futuro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Botão que abre o menu -->
+<div class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</div>
+
+  <!-- Menu lateral com links -->
+  <nav class="sidebar" id="sidebar">
+    <a href="home.html"><i class="fas fa-home"></i> Home</a>
+    <a href="fotos.html"><i class="fas fa-heart"></i> Nós</a>
+    <a href="contrato.html"><i class="fas fa-file-contract"></i> Contrato</a>
+    <a href="https://open.spotify.com/playlist/1OeaweSisAMOKtZWN0Isdo?si=vrKcLni6Rf6HM-VP0L0oNg&pi=0atvvAnET-G0p" target="_blank"><i class="fas fa-music"></i> Nossas Músicas</a>
+    <a href="futuro.html"><i class="fas fa-star"></i> Futuro</a>
+  </nav>
+
+<main class="futuro-container">
+  <h1>O que o Futuro Reserva pra Gente? 🔮</h1>
+
+  <!-- Linha do tempo -->
+  <section class="timeline">
+    <div class="evento">
+        <strong>2025</strong> - Nosso encontro mais lindo 🌅  
+        <p class="subfrase">Nos enocntramos no festival de Cabreúva, eu observei ocultamente cada detalhe seu e Deus fez todo o resto.</p>
+    </div>
+    
+    <div class="evento">
+        <strong>2025/2</strong> - Nossa noite vendo as estrelas 💫  
+        <p class="subfrase">Nós dois detados no pula pula vendo as estrelas, falando do nosso futuro, eu ignorando completamente as estrelas porque tenho uma constelação toda em pessoa do meu lado.</p>
+    </div>
+
+    <div class="evento">
+        <strong>2025/2</strong> - As alianças vieram 💍  
+        <p class="subfrase">No dia 13 de Setembro de 2025 eu te entreguei nossa aliança de namoro, eu planejei e observei cada detalhe...Videos que você mandou falando o tamanho que usava, os modelos que você me mandou uma vez lá no começo, criar esse site para que você veja todas as vezes e lembre como você é importante para mim.</p>
+    </div>
+
+    <!-- Carta do futuro -->
+  <section class="carta-futuro">
+    <h2>Uma Carta de 2035 📝</h2>
+    <p>
+      "Amor, passaram-se 10 anos desde que escrevi esse site. Hoje, estou escrevendo ao seu lado, e seguimos juntos — rindo, sonhando e nos apoiando.  
+      Ainda lembro da sensação de olhar nos seus olhos e seu abraço forte naquele dia... e nunca mais quis sair dele.  
+      Te amo cada dia mais, e isso nunca mudou. Obrigado por dizer "SIM" lá atrás. Você é minha melhor decisão."  
+      <br><br>– Com todo amor, Matheus do futuro 💌
+    </p>
+  </section>
+
+  <!-- Escolha romântica -->
+  <section class="escolha-romantica">
+    <h2>Se você pudesse escolher, viveria tudo isso comigo? ❤️</h2>
+    <div class="botoes-escolha">
+      <button class="btn-escolha" id="btnSim">Sim, mil vezes sim!</button>
+      <button class="btn-escolha" id="btnClaro">Claro, nem precisava perguntar!</button>
+    </div>
+    <p id="respostaEscolha" class="oculto-resposta"></p>
+  </section>
+
+  <!-- Previsão das estrelas -->
+  <section class="estrelas-futuro">
+    <button class="btn-estrelas" id="verPrevisao">✨ Ver Previsão das Estrelas</button>
+    <p id="previsaoTexto" class="oculto-previsao"></p>
+  </section>
+</main>
+
+<!-- Frases rodando -->
+<div class="barra-frases">
+  <div class="frases-movendo">
+    Nosso amor é o mais importante para mim ❤️ • Ir no festival aquele dia foi o melhor presente que Deus me deu 🎁 • Quero rir com você todos os dias 😂 • Quero viver os melhores momentos da minha vida com você 🧬 • Te amo mais a cada segundo que passa ⏳ •
+    </div>
+  </div>
+
+<footer class="footer-romantico">
+    <p>Feito com Amor por Matheus, só para você!</p>
+</footer>
+
+<!-- Scripts -->
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const sidebar = document.getElementById('sidebar');
+  menuToggle.addEventListener('click', () => {
+    sidebar.classList.toggle('active');
+  });
+
+  document.getElementById('btnSim').addEventListener('click', () => {
+    document.getElementById('respostaEscolha').innerText = "Você acabou de me dar o futuro mais feliz de todos! 💖";
+    document.getElementById('respostaEscolha').classList.remove('oculto-resposta');
+  });
+
+  document.getElementById('btnClaro').addEventListener('click', () => {
+    document.getElementById('respostaEscolha').innerText = "Você é o meu destino mais bonito! 💞";
+    document.getElementById('respostaEscolha').classList.remove('oculto-resposta');
+  });
+
+  document.getElementById('verPrevisao').addEventListener('click', () => {
+    document.getElementById('previsaoTexto').innerText = "As estrelas dizem: vocês nasceram para sorrir juntos. Preparem-se, o universo está só começando a conspirar a favor desse amor. ✨💑";
+    document.getElementById('previsaoTexto').classList.remove('oculto-previsao');
+  });
+</script>
+
+</body>
+</html>

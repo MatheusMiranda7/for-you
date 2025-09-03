@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Nosso Amor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+      <!-- Botão que abre o menu -->
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Menu lateral com links -->
+    <nav class="sidebar" id="sidebar">
+      <a href="home.html"><i class="fas fa-home"></i> Home</a>
+      <a href="fotos.html"><i class="fas fa-heart"></i> Nós</a>
+      <a href="contrato.html"><i class="fas fa-file-contract"></i> Contrato</a>
+      <a href="https://open.spotify.com/playlist/1OeaweSisAMOKtZWN0Isdo?si=vrKcLni6Rf6HM-VP0L0oNg&pi=0atvvAnET-G0p" target="_blank"><i class="fas fa-music"></i> Nossas Músicas</a>
+      <a href="futuro.html"><i class="fas fa-star"></i> Futuro</a>
+    </nav>
+
+    <div class="fotos-container">
+    <h1 class="fotos-titulo">
+      Você disse SIM!
+      <video src="video/video1.mp4" autoplay muted loop playsinline class="video-emoji"></video>
+    </h1>
+
+  <section class="motivos">
+    <h2>13 motivos pelos quais eu te amo ❤️</h2>
+    <div class="cards-motivos">
+      <div class="motivo-card">Seu sorriso é a coisa mais linda que já vi, ainda mais quando voce sorri pressionando os dentes 😁</div>
+      <div class="motivo-card">Você me entende com um olhar 🥺</div>
+      <div class="motivo-card">Seu abraço é meu lugar favorito 🤗</div>
+      <div class="motivo-card">Você faz qualquer lugar parecer meu lar, mas é porque meu lar é você 🏠</div>
+      <div class="motivo-card">Eu amo quando voce me enche de cheirinhos 👃🏻</div>
+      <div class="motivo-card">A forma como você cuida de mim me encanta (voce grudada em mim como um carrapato) 💞</div>
+      <div class="motivo-card">Quando está quieta demais fico me remoendo, se fiz algo que não tenha gostado 🤫</div>
+      <div class="motivo-card">Você me fez voltar a sorrir com seu jeito doce 🍪</div>
+      <div class="motivo-card">Pode parecer besta mas com você eu descobri o que é realmente amar uma pessoa 😍</div>
+      <div class="motivo-card">Voce se entregou a esse amor da mesma forma que eu, fomos de cabeça sem medo 💪🏻</div>
+      <div class="motivo-card">Fazer planos com voce me trás uma sensação boa de que estou indo para o rumo certo 🛣️</div>
+      <div class="motivo-card">Seus olhos me dizem coisas sobre o amor que eu não sei descrever 👀</div>
+      <div class="motivo-card">Porque é você... sempre foi você... e sempre será você 🫶</div>
+    </div>
+  </section>
+
+  <div class="barra-frases">
+    <div class="frases-movendo">
+    Nosso amor é o mais importante para mim ❤️ • Ir no festival aquele dia foi o melhor presente que Deus me deu 🎁 • Quero rir com você todos os dias 😂 • Quero viver os melhores momentos da minha vida com você 🧬 • Te amo mais a cada segundo que passa ⏳ •
+    </div>
+  </div>
+ 
+  <footer class="footer-romantico">
+    <p>Feito com Amor por Matheus, só para você!</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.presente-btn').forEach(botao => {
+      botao.addEventListener('click', () => {
+        const imagem = botao.nextElementSibling;
+        imagem.hidden = !imagem.hidden;
+      });
+    });
+  </script>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidebar = document.getElementById('sidebar');
+
+    menuToggle.addEventListener('click', () => {
+      sidebar.classList.toggle('active');
+    });
+  </script>
+
+
+  <script src="script.js"></script>
+    
+</body>
+</html>

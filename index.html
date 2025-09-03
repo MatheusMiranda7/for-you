@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quer namorar comigo?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Quer namorar comigo? 💖</h1>
+
+  <div class="buttons">
+    <button onclick="responder()">Sim</button>
+    <button id="nao">Não</button>
+  </div>
+
+  <script>
+    const nao = document.getElementById("nao");
+
+    function mudarPosicao() {
+      const larguraBotao = nao.offsetWidth;
+      const alturaBotao = nao.offsetHeight;
+
+      const larguraMax = window.innerWidth - larguraBotao - 20;
+      const alturaMax = window.innerHeight - alturaBotao - 20;
+
+      const x = Math.random() * larguraMax;
+      const y = Math.random() * alturaMax;
+
+      nao.style.position = "fixed";
+      nao.style.left = `${x}px`;
+      nao.style.top = `${y}px`;
+    }
+
+    function responder() {
+      window.location.href = "home.html";
+    }
+
+    function iniciarMovimento() {
+      mudarPosicao();
+      setTimeout(iniciarMovimento, 300); // ajustável
+    }
+
+    // Detecção de celular
+    if (/Mobi|Android/i.test(navigator.userAgent)) {
+      iniciarMovimento();
+      nao.addEventListener("touchstart", mudarPosicao);
+    } else {
+      // Em desktop, movimento só com hover
+      nao.addEventListener("mouseover", mudarPosicao);
+    }
+
+    window.onload = mudarPosicao;
+  </script>
+</body>
+</html>
